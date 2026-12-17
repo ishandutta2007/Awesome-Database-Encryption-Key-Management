@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Encryption at Rest (with BYOK/KMIP)](https://mongodb.com)**  
-
-  Managed database encryption platform combining native storage-engine encryption with Customer-Managed Keys (CMK) via AWS KMS, Azure Key Vault, Google Cloud KMS, and KMIP-compliant HSMs, alongside Queryable Encryption.
-
-
-
-- **[HCP Vault (HashiCorp Cloud Platform)](https://hashicorp.com)**  
-
-  Managed enterprise secrets management and Encryption-as-a-Service platform providing dynamic database credentials, transit encryption, and centralized key lifecycle management.
-
-
-
-- **[AWS Key Management Service (AWS KMS)](https://amazon.com)**  
-
-  Fully managed cloud key management service integrated natively with Amazon RDS, Aurora, DynamoDB, Redshift, and DocumentDB using FIPS 140-3 validated hardware security modules.
-
-
-
-- **[Google Cloud KMS](https://google.com)**  
-
-  Cloud-hosted key management service supporting Customer-Managed Encryption Keys (CMEK), Cloud HSM, and External Key Manager (EKM) for Cloud SQL, Spanner, AlloyDB, and BigQuery.
-
-
-
-- **[Azure Key Vault](https://microsoft.com)**  
-
-  Cloud service for securely storing and managing cryptographic keys, secrets, and TLS certificates used by Azure SQL, Cosmos DB, and Azure Database for PostgreSQL/MySQL.
-
-
-
-- **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)**  
-
-  Enterprise data-centric security platform offering transparent file/database encryption, centralized enterprise key management (KMIP), and format-preserving tokenization.
-
-
-
-- **[Fortanix Data Security Manager (DSM)](https://fortanix.com)**  
-
-  Unified HSM and Key Management Service powered by Confidential Computing that delivers centralized key lifecycle management, KMIP integration, and tokenization for enterprise databases.
-
-
-
-- **[Evervault](https://evervault.com)**  
-
-  Developer-focused encryption infrastructure providing transparent encryption proxies, secure enclaves, and field-level encryption SDKs so sensitive database columns remain encrypted at all times.
-
-
-
-- **[Skyflow](https://skyflow.com)**  
-
-  Zero-trust Data Privacy Vault delivered as an API that isolates, encrypts, tokenizes, and governs PII/PHI separately from core application databases.
-
-
-
-- **[Baffle](https://baffle.io)**  
-
-  No-code data protection and encryption-in-use platform acting as a transparent reverse proxy in front of cloud and on-premises databases to enforce column-level encryption and dynamic masking.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Azure Key Vault](https://microsoft.com)** | Cloud service for securely storing and managing cryptographic keys, secrets, and TLS certificates used by Azure SQL, Cosmos DB, and Azure Database for PostgreSQL/MySQL. | **$0.03 per 10,000 operations** (Standard tier); ~$1.00–$5.00 per 10,000 HSM operations (Premium). | **30-day free trial** with **$200 Azure credit** for new accounts (no permanent free tier for Key Vault operations). | **~$3.1T+ market cap** (Microsoft) |
+| **[AWS Key Management Service (AWS KMS)](https://amazon.com)** | Fully managed cloud key management service integrated natively with Amazon RDS, Aurora, DynamoDB, Redshift, and DocumentDB using FIPS 140-3 validated hardware security modules. | **$1.00/month** per Customer Managed Key (CMK) + **$0.03 per 10,000 requests** beyond the free tier. | **20,000 requests/month** free forever (symmetric & asymmetric combined; $1/mo key storage not included). | **~$2.2T+ market cap** (Amazon) |
+| **[Google Cloud KMS](https://google.com)** | Cloud-hosted key management service supporting Customer-Managed Encryption Keys (CMEK), Cloud HSM, and External Key Manager (EKM) for Cloud SQL, Spanner, AlloyDB, and BigQuery. | **$0.06/month** per active software key version ($1.00/mo for Cloud HSM) + **$0.03 per 10,000 operations**. | **100 active key versions/month** & **10,000 cryptographic operations/month** free forever (via Cloud KMS Autokey). | **~$2.1T+ market cap** (Alphabet / Google) |
+| **[Thales CipherTrust Data Security Platform](https://thalesgroup.com)** | Enterprise data-centric security platform offering transparent file/database encryption, centralized enterprise key management (KMIP), and format-preserving tokenization. | Starts at **€165/month** for modular cloud encryption services via Thales Data Protection on Demand (DPoD). | **30-day free trial** for standard DPoD cloud services (**90-day trial** for select add-ons); **free-forever** Community Edition for dev/test. | **~$55B–$58B market cap** (€22.14B 2025 revenue) |
+| **[MongoDB Atlas Encryption at Rest (with BYOK/KMIP)](https://mongodb.com)** | Managed database encryption platform combining native storage-engine encryption with Customer-Managed Keys (CMK) via AWS KMS, Azure Key Vault, Google Cloud KMS, and KMIP-compliant HSMs, alongside Queryable Encryption. | Flex tier starts at **$0.011/hour** (~$8–$30/month); Dedicated (M10+) starts at **$0.08/hour** (~$57/month). | **M0 Free Cluster** free forever: **512 MB storage**, shared RAM, and shared vCPU. | **~$21B–$27B market cap** ($2.46B FY26 revenue) |
+| **[HCP Vault (HashiCorp Cloud Platform)](https://hashicorp.com)** | Managed enterprise secrets management and Encryption-as-a-Service platform providing dynamic database credentials, transit encryption, and centralized key lifecycle management. | Development tier starts at **$0.62/hour** (~$45/month, max 25 clients); Essentials starts at **$1.58/hour** + **$72.92/month per client**. | **$500 HCP trial credit** for new accounts (no permanent free tier for managed HCP Vault). | **$6.4B acquisition** by IBM (2025); ~$500M–$600M revenue |
+| **[Fortanix Data Security Manager (DSM)](https://fortanix.com)** | Unified HSM and Key Management Service powered by Confidential Computing that delivers centralized key lifecycle management, KMIP integration, and tokenization for enterprise databases. | Custom annual/monthly SaaS subscription (1-year minimum term for production; quote-based by metered crypto operations). | **30-day free trial** of DSM SaaS (Enterprise tier capabilities, no credit card required). | **~$360M–$460M valuation** (~$25M–$55M est. revenue) |
+| **[Skyflow](https://skyflow.com)** | Zero-trust Data Privacy Vault delivered as an API that isolates, encrypts, tokenizes, and governs PII/PHI separately from core application databases. | Quote-based enterprise annual contracts (varies by data subjects protected and deployment scope). | **Free "Try Account"** for non-production proof-of-concept evaluation with mock/test data (request-gated). | **~$120M–$180M valuation** (~$19.8M–$24.5M est. revenue) |
+| **[Evervault](https://evervault.com)** | Developer-focused encryption infrastructure providing transparent encryption proxies, secure enclaves, and field-level encryption SDKs so sensitive database columns remain encrypted at all times. | Platform plan starts at **$995/month + usage** (historical baseline Pro tiers from **$395/month**; ~$0.005/decrypt). | **Free Sandbox account** with no time limit: unlimited encryptions, ~5,000 decrypts, and restricted team seats. | **~$100M valuation** (2026 Series B; ~$2.4M est. revenue) |
+| **[Baffle](https://baffle.io)** | No-code data protection and encryption-in-use platform acting as a transparent reverse proxy in front of cloud and on-premises databases to enforce column-level encryption and dynamic masking. | Quote-based enterprise licensing (varies by protected data sources, cloud databases, and compliance scope). | **30-day free trial** available for specific cloud data de-identification and AWS Marketplace deployments. | **~$80M valuation** (~$3.3M–$7.6M est. revenue) |
 
 
 

@@ -1,46 +1,50 @@
-# Awesome-Database-Encryption-Key-Management
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Database Encryption & Key Management Banner" width="100%" />
 
-## Top Database Encryption & Key Management Ecosystem
+  <br/>
 
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Encryption-Key-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Encryption-Key-Management?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Encryption-Key-Management/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Database-Encryption-Key-Management?style=flat-square&color=blue" alt="GitHub Forks"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</div>
 
+# 🔐 Awesome Database Encryption & Key Management
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Transparent Data Encryption (TDE), Field-Level Encryption, KMS, HSMs & Zero-Trust Secret Management*  
-
-**Last updated: December 2026**
-
-
+> **Curated List of SaaS Platforms & Open-Source GitHub Projects for Database Security, Transparent Data Encryption (TDE), Field-Level Encryption, KMS, HSMs & Zero-Trust Secret Management**  
+> *Last updated: December 2026*
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Database Encryption & Key Management**. These tools protect sensitive data at rest, in transit, and in use through Transparent Data Encryption (TDE), Client-Side Field-Level Encryption (CSFLE), Queryable Encryption, Hardware Security Modules (HSM), envelope encryption, automated key rotation, and tokenization proxies across relational, NoSQL, and cloud-native databases.
 
-
-
-**Examples** include MongoDB Atlas Encryption at Rest, HashiCorp Vault, AWS KMS, Google Cloud KMS, Azure Key Vault, Thales CipherTrust, Fortanix, Evervault, Skyflow, and Baffle (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, cryptographic proxies, database TDE extensions, open KMS engines, and envelope encryption SDKs — ideal for security engineers, DBAs, cryptographers, and platform architects.
-
-
+- **Enterprise & Cloud Leaders:** Microsoft Azure Key Vault, AWS KMS, Google Cloud KMS, Thales CipherTrust, MongoDB Atlas Encryption at Rest, HCP Vault, Fortanix, Skyflow, Evervault, and Baffle.
+- **Open-Source Ecosystem:** Every major active project for self-hosting, cryptographic proxies, database TDE extensions, open KMS engines, and envelope encryption SDKs — ideal for security engineers, DBAs, cryptographers, and platform architects.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚖️ Disclaimer](#️-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **database encryption and encryption key lifecycle management (EKLM)** market is valued at approximately **$2.5B–$3.5B** (2025–2026) and is projected to grow at a **13%–22%+ CAGR** through the early 2030s, driven by cloud migration, zero-trust mandates, and strict data privacy regulations (GDPR, HIPAA, PCI-DSS).
 
-- [Disclaimer](#disclaimer)
+The sector exhibits a **moderately concentrated, hybrid structure**: hyperscalers and legacy security monoliths (Microsoft, AWS, Google Cloud, Thales) dominate core enterprise deployments via native cloud KMS and HSMs, while the edge remains **fragmented** with specialized SaaS privacy vaults, multi-cloud key managers, and open-source cryptographic proxies competing on developer experience, BYOK/HYOK, and post-quantum readiness.
 
+---
 
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +59,110 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Evervault](https://evervault.com)** | Developer-focused encryption infrastructure providing transparent encryption proxies, secure enclaves, and field-level encryption SDKs so sensitive database columns remain encrypted at all times. | Platform plan starts at **$995/month + usage** (historical baseline Pro tiers from **$395/month**; ~$0.005/decrypt). | **Free Sandbox account** with no time limit: unlimited encryptions, ~5,000 decrypts, and restricted team seats. | **~$100M valuation** (2026 Series B; ~$2.4M est. revenue) |
 | **[Baffle](https://baffle.io)** | No-code data protection and encryption-in-use platform acting as a transparent reverse proxy in front of cloud and on-premises databases to enforce column-level encryption and dynamic masking. | Quote-based enterprise licensing (varies by protected data sources, cloud databases, and compliance scope). | **30-day free trial** available for specific cloud data de-identification and AWS Marketplace deployments. | **~$80M valuation** (~$3.3M–$7.6M est. revenue) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
+*Sorted descending by GitHub stars.*
 
-
-## Open-Source GitHub Projects
-
-
-
-- **[OpenBao](https://github.com)**  
-
-  Open-source, Linux Foundation-backed fork of HashiCorp Vault providing secrets management, Encryption-as-a-Service (Transit engine), dynamic database credential rotation, and KMIP/KMS capabilities.
-
-
-
-- **[Acra (Cossack Labs)](https://github.com)**  
-
-  Open-source database security suite and cryptographic proxy providing transparent field-level encryption, searchable encryption, SQL firewalling, and intrusion detection for PostgreSQL and MySQL.
-
-
-
-- **[pg_tde (Percona Transparent Data Encryption)](https://github.com)**  
-
-  Open-source Transparent Data Encryption (TDE) extension for PostgreSQL that encrypts database tables and WAL files at rest with external KMS integration (OpenBao, Vault, KMIP).
-
-
-
-- **[pgcrypto (PostgreSQL)](https://github.com)**  
-
-  Core built-in PostgreSQL cryptographic module offering symmetric/asymmetric column-level encryption, PGP functions, and password hashing directly inside SQL queries.
-
-
-
-- **[Infisical](https://github.com)**  
-
-  Open-source secrets management and KMS platform providing dynamic database lease generation, automated key rotation, and end-to-end encrypted secret syncing for applications.
-
-
-
-- **[Mozilla SOPS (Secrets OPerationS)](https://github.com)**  
-
-  Open-source editor and CLI for encrypting structured configuration files and database seed secrets using AWS KMS, GCP KMS, Azure Key Vault, age, and PGP.
-
-
-
-- **[AWS Encryption SDK](https://github.com)**  
-
-  Open-source client-side encryption library implementing envelope encryption, data key caching, and cryptographic best practices for encrypting database payloads before storage.
-
-
-
-- **[Google Tink](https://github.com)**  
-
-  Multi-language, cross-platform open-source cryptographic library built by Google security engineers providing misuse-resistant APIs for AEAD encryption, deterministic encryption, and KMS envelope wrapping.
-
-
-
-- **[Age](https://github.com)**  
-
-  Simple, modern, and secure open-source file and database dump encryption tool featuring small explicit keys, zero configuration, and SSH/plugin key support.
-
-
-
-- **[SoftHSMv2](https://github.com)**  
-
-  Open-source software implementation of a Hardware Security Module (HSM) accessible via PKCS#11, widely used for testing and self-hosting database master key storage.
-
-
-
-- **[Cosmian KMS](https://github.com)**  
-
-  High-performance open-source Key Management Server written in Rust supporting KMIP 2.1, post-quantum cryptography, PKCS#11, and database Transparent Data Encryption (TDE) integrations.
-
-
-
-- **[PyKMIP](https://github.com)**  
-
-  Open-source Python implementation of the OASIS Key Management Interoperability Protocol (KMIP) used to broker encryption keys for MongoDB, MySQL, MariaDB, and PostgreSQL TDE.
-
-
-
-- **[Barbican (OpenStack Key Manager)](https://github.com)**  
-
-  Open-source REST API service designed for the secure storage, provisioning, and lifecycle management of symmetric/asymmetric encryption keys and X.509 database certificates.
-
-
-
-- **[SPIFFE & SPIRE](https://github.com)**  
-
-  CNCF open-source workload identity and short-lived X.509 certificate authority framework enabling automated mutual TLS (mTLS) encryption in transit between services and databases.
-
-
-
-- **[cert-manager](https://github.com)**  
-
-  Cloud-native Kubernetes controller that automates issuing, renewing, and rotating TLS certificates for encrypting database connections in transit.
-
-
-
-- **[Sealed Secrets (Bitnami)](https://github.com)**  
-
-  Kubernetes controller and CLI allowing teams to safely encrypt database connection strings and master encryption keys into GitOps repositories using asymmetric cryptography.
-
-
-
-- **[External Secrets Operator (ESO)](https://github.com)**  
-
-  Kubernetes operator that synchronizes database credentials and encryption keys from external KMS and secret stores into Kubernetes Secrets with automated rotation.
-
-
-
-- **[Themis (Cossack Labs)](https://github.com)**  
-
-  High-level open-source cryptographic services library for securing database fields at rest and data in transit across 14+ programming languages.
-
-
-
-- **[Vaultwarden](https://github.com)**  
-
-  Lightweight, open-source self-hosted credential vault server written in Rust for securely storing and sharing root database master keys and recovery tokens.
-
-
-
-- **[KMS-Lite / LocalStack KMS](https://github.com)**  
-
+- **[LocalStack](https://github.com/localstack/localstack)** [![GitHub stars](https://img.shields.io/github/stars/localstack/localstack?style=social&color=white)](https://github.com/localstack/localstack/stargazers)  
   Open-source local cloud emulator providing a complete AWS KMS API implementation for developing and testing envelope database encryption offline.
 
+- **[Vaultwarden](https://github.com/dani-garcia/vaultwarden)** [![GitHub stars](https://img.shields.io/github/stars/dani-garcia/vaultwarden?style=social&color=white)](https://github.com/dani-garcia/vaultwarden/stargazers)  
+  Lightweight, open-source self-hosted credential vault server written in Rust for securely storing and sharing root database master keys and recovery tokens.
 
+- **[Infisical](https://github.com/Infisical/infisical)** [![GitHub stars](https://img.shields.io/github/stars/Infisical/infisical?style=social&color=white)](https://github.com/Infisical/infisical/stargazers)  
+  Open-source secret management and KMS platform for syncing encrypted database credentials, dynamic secrets, and envelope encryption keys across teams and infrastructure.
 
-### Additional Strong Open-Source Options
+- **[SOPS (Secrets OPerationS)](https://github.com/getsops/sops)** [![GitHub stars](https://img.shields.io/github/stars/getsops/sops?style=social&color=white)](https://github.com/getsops/sops/stargazers)  
+  CNCF open-source editor of encrypted files that supports YAML, JSON, ENV, INI, and binary formats and encrypts with AWS KMS, GCP KMS, Azure Key Vault, age, and PGP.
 
+- **[Age](https://github.com/FiloSottile/age)** [![GitHub stars](https://img.shields.io/github/stars/FiloSottile/age?style=social&color=white)](https://github.com/FiloSottile/age/stargazers)  
+  Simple, modern, and secure open-source file and database dump encryption tool featuring small explicit keys, zero configuration, and SSH/plugin key support.
 
+- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+  Cloud-native Kubernetes controller that automates issuing, renewing, and rotating TLS certificates for encrypting database connections in transit.
 
-- **[MariaDB File Key Management Plugin](https://github.com)** — Built-in open-source encryption plugin enabling Data-at-Rest Encryption for InnoDB tablespaces and binary logs.
+- **[Sealed Secrets (Bitnami)](https://github.com/bitnami-labs/sealed-secrets)** [![GitHub stars](https://img.shields.io/github/stars/bitnami-labs/sealed-secrets?style=social&color=white)](https://github.com/bitnami-labs/sealed-secrets/stargazers)  
+  Kubernetes controller and CLI allowing teams to safely encrypt database connection strings and master encryption keys into GitOps repositories using asymmetric cryptography.
 
-- **[Percona Server Keyring Plugins](https://github.com)** — Open-source keyring plugins (`keyring_vault`, `keyring_kmip`, `keyring_file`) bringing enterprise TDE to MySQL community deployments.
+- **[smallstep/certificates](https://github.com/smallstep/certificates)** [![GitHub stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
+  Private certificate authority (`step-ca`) and ACME server for automating short-lived mTLS certificates for PostgreSQL, MySQL, and distributed databases.
 
-- **[SQLCipher](https://github.com)** — Open-source extension to SQLite providing transparent 256-bit AES encryption of database files for embedded and mobile applications.
+- **[SQLCipher](https://github.com/sqlcipher/sqlcipher)** [![GitHub stars](https://img.shields.io/github/stars/sqlcipher/sqlcipher?style=social&color=white)](https://github.com/sqlcipher/sqlcipher/stargazers)  
+  Open-source extension to SQLite providing transparent 256-bit AES encryption of database files for embedded and mobile applications.
 
-- **[gocryptfs](https://github.com)** — Encrypted overlay filesystem written in Go used to transparently encrypt underlying database data directories on Linux hosts.
+- **[MariaDB File Key Management Plugin](https://github.com/MariaDB/server)** [![GitHub stars](https://img.shields.io/github/stars/MariaDB/server?style=social&color=white)](https://github.com/MariaDB/server/stargazers)  
+  Built-in open-source encryption plugin enabling Data-at-Rest Encryption for InnoDB tablespaces and binary logs.
+
+- **[External Secrets Operator (ESO)](https://github.com/external-secrets/external-secrets)** [![GitHub stars](https://img.shields.io/github/stars/external-secrets/external-secrets?style=social&color=white)](https://github.com/external-secrets/external-secrets/stargazers)  
+  Kubernetes operator that synchronizes database credentials and encryption keys from external KMS and secret stores into Kubernetes Secrets with automated rotation.
+
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Open-source, Linux Foundation-backed fork of HashiCorp Vault providing secrets management, Encryption-as-a-Service (Transit engine), dynamic database credential rotation, and KMIP/KMS capabilities.
+
+- **[gocryptfs](https://github.com/rfjakob/gocryptfs)** [![GitHub stars](https://img.shields.io/github/stars/rfjakob/gocryptfs?style=social&color=white)](https://github.com/rfjakob/gocryptfs/stargazers)  
+  Encrypted overlay filesystem written in Go used to transparently encrypt underlying database data directories on Linux hosts.
+
+- **[Google Tink](https://github.com/google/tink)** [![GitHub stars](https://img.shields.io/github/stars/google/tink?style=social&color=white)](https://github.com/google/tink/stargazers)  
+  Multi-language, cross-platform open-source cryptographic library built by Google security engineers providing misuse-resistant APIs for AEAD encryption, deterministic encryption, and KMS envelope wrapping.
+
+- **[SPIFFE & SPIRE](https://github.com/spiffe/spire)** [![GitHub stars](https://img.shields.io/github/stars/spiffe/spire?style=social&color=white)](https://github.com/spiffe/spire/stargazers)  
+  CNCF open-source workload identity and short-lived X.509 certificate authority framework enabling automated mutual TLS (mTLS) encryption in transit between services and databases.
+
+- **[Acra (Cossack Labs)](https://github.com/cossacklabs/acra)** [![GitHub stars](https://img.shields.io/github/stars/cossacklabs/acra?style=social&color=white)](https://github.com/cossacklabs/acra/stargazers)  
+  Open-source database security suite and cryptographic proxy providing transparent field-level encryption, searchable encryption, SQL firewalling, and intrusion detection for PostgreSQL and MySQL.
+
+- **[Percona Server Keyring Plugins](https://github.com/percona/percona-server)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+  Open-source keyring plugins (`keyring_vault`, `keyring_kmip`, `keyring_file`) bringing enterprise TDE to MySQL community deployments.
+
+- **[Themis (Cossack Labs)](https://github.com/cossacklabs/themis)** [![GitHub stars](https://img.shields.io/github/stars/cossacklabs/themis?style=social&color=white)](https://github.com/cossacklabs/themis/stargazers)  
+  High-level open-source cryptographic services library for securing database fields at rest and data in transit across 14+ programming languages.
+
+- **[SoftHSMv2](https://github.com/softhsm/SoftHSMv2)** [![GitHub stars](https://img.shields.io/github/stars/softhsm/SoftHSMv2?style=social&color=white)](https://github.com/softhsm/SoftHSMv2/stargazers)  
+  Open-source software implementation of a Hardware Security Module (HSM) accessible via PKCS#11, widely used for testing and self-hosting database master key storage.
+
+- **[Cosmian KMS](https://github.com/Cosmian/kms)** [![GitHub stars](https://img.shields.io/github/stars/Cosmian/kms?style=social&color=white)](https://github.com/Cosmian/kms/stargazers)  
+  High-performance open-source Key Management Server written in Rust supporting KMIP 2.1, post-quantum cryptography, PKCS#11, and database Transparent Data Encryption (TDE) integrations.
+
+- **[pg_tde (Percona Transparent Data Encryption)](https://github.com/percona/pg_tde)** [![GitHub stars](https://img.shields.io/github/stars/percona/pg_tde?style=social&color=white)](https://github.com/percona/pg_tde/stargazers)  
+  Open-source Transparent Data Encryption (TDE) extension for PostgreSQL that encrypts database tables and WAL files at rest with external KMS integration (OpenBao, Vault, KMIP).
+
+- **[PyKMIP](https://github.com/OpenKMIP/PyKMIP)** [![GitHub stars](https://img.shields.io/github/stars/OpenKMIP/PyKMIP?style=social&color=white)](https://github.com/OpenKMIP/PyKMIP/stargazers)  
+  Open-source Python implementation of the OASIS Key Management Interoperability Protocol (KMIP) used to broker encryption keys for MongoDB, MySQL, MariaDB, and PostgreSQL TDE.
+
+- **[Barbican (OpenStack Key Manager)](https://github.com/openstack/barbican)** [![GitHub stars](https://img.shields.io/github/stars/openstack/barbican?style=social&color=white)](https://github.com/openstack/barbican/stargazers)  
+  Open-source REST API service designed for the secure storage, provisioning, and lifecycle management of symmetric/asymmetric encryption keys and X.509 database certificates.
+
+---
+
+## 🤝 How to Contribute
+
+1. Fork this repository.
+2. Add or update an entry in the appropriate section (alphabetical or sorted by star count / company size).
+3. Ensure descriptions are concise, factual, and link to official documentation or GitHub repositories.
+4. Open a Pull Request!
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Encryption-Key-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Encryption-Key-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Database Encryption & Key Management**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your security & platform engineering teams
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and open-source star counts are subject to change over time. Always verify current pricing and licensing directly with the respective vendor or project repository before making architectural or procurement decisions.
